@@ -564,12 +564,11 @@
 
     document.getElementById("waShareBtn").addEventListener("click", () => {
       const sample = recentItems[0] || convertText(document.getElementById("nameInput").value.trim() || "Nickname", "script");
-      window.open("https://wa.me/?text=" + encodeURIComponent(sample), "_blank", "noopener");
+      window.open("https://wa.me/8801608872287?text=" + encodeURIComponent(sample), "_blank", "noopener");
     });
 
     document.getElementById("tgShareBtn").addEventListener("click", () => {
-      const sample = recentItems[0] || convertText(document.getElementById("nameInput").value.trim() || "Nickname", "script");
-      window.open("https://t.me/share/url?url=" + encodeURIComponent("https://nickfinder.net") + "&text=" + encodeURIComponent(sample), "_blank", "noopener");
+      window.open("https://t.me/SK_SAGOR_16", "_blank", "noopener");
     });
 
     document.getElementById("infiniteToggle").addEventListener("change", renderStyles);
