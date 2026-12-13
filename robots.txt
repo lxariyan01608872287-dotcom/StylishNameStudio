@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://lxariyan01608872287-dotcom.github.io/StylishNameStudio/sitemap.xml
